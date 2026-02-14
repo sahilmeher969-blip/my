@@ -1,0 +1,168 @@
+@import url("https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Spartan", sans-serif;
+  box-sizing: border-box;
+}
+
+/* ---------------- BORDER EFFECT ---------------- */
+
+.border {
+  border: 2px solid transparent;
+}
+
+.border:hover {
+  border: 2px solid rgb(247, 245, 245);
+}
+
+/* ---------------- HEADER ---------------- */
+
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffdb58;
+  padding: 20px 80px;
+}
+
+/* ---------------- LOGO ---------------- */
+
+.nev-logo {
+  height: 80px;
+  width: 120px;
+}
+
+.logo {
+  background-image: url("HVK.png");
+  background-size: cover;
+  background-position: center;
+  height: 111px;
+  width: 112%;
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#navbar li {
+  list-style: none;
+  padding: 0 20px;
+  position: relative;
+}
+
+#navbar li a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #a712e2;
+  transition: 0.3s ease;
+}
+
+#navbar li a:hover,
+#navbar li a.active {
+  color: rgb(12, 27, 197);
+}
+
+#navbar li a.active::after,
+#navbar li a:hover::after {
+  content: "";
+  width: 30%;
+  height: 2px;
+  background-color: rgb(249, 4, 16);
+  position: absolute;
+  bottom: -4px;
+  left: 20px;
+}
+
+/* ---------------- PANEL ---------------- */
+
+.panal {
+  height: 40px;
+  background-color: #222f3d;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  color: white;
+}
+
+.panal-ops p {
+  display: inline;
+  margin-left: 10px;
+}
+
+.panal-ops {
+  width: 70%;
+  font-size: 0.9rem;
+}
+
+.penal-Details {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* ---------------- SLIDER ---------------- */
+
+.slider {
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+  position: relative;
+}
+
+.slides {
+  display: flex;
+  width: 500%; /* 5 images */
+  height: 100%;
+  animation: slide 20s linear infinite;
+}
+
+.slides img {
+  width: 100%; /* Each image full screen */
+  height: 650px;
+  object-fit: cover;
+}
+
+/* ---------------- SLIDE ANIMATION ---------------- */
+
+@keyframes slide {
+  0% {
+    margin-left: 0%;
+  }
+  20% {
+    margin-left: 0%;
+  }
+
+  25% {
+    margin-left: -100%;
+  }
+  40% {
+    margin-left: -100%;
+  }
+
+  45% {
+    margin-left: -200%;
+  }
+  60% {
+    margin-left: -200%;
+  }
+
+  65% {
+    margin-left: -300%;
+  }
+  80% {
+    margin-left: -300%;
+  }
+
+  85% {
+    margin-left: -400%;
+  }
+  100% {
+    margin-left: -400%;
+  }
+}
